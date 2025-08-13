@@ -1,0 +1,20 @@
+# RewriteEngine On
+# RewriteBase /
+
+# # Redirect "clean" URLs to corresponding PHP files
+# RewriteCond %{REQUEST_FILENAME} !-f
+# RewriteCond %{REQUEST_FILENAME} !-d
+# RewriteRule ^menu$ public/menu.php [L]
+# RewriteRule ^order$ public/order.php [L]
+# RewriteRule ^payment$ public/payment.php [L]
+# RewriteRule ^invoice$ public/invoice.php [L]
+# RewriteRule ^process_order$ public/process_order.php [L]
+# RewriteRule ^process_payment$ public/process_payment.php [L]
+
+# RewriteRule ^kasir$ admin/login.php [L]
+# RewriteRule ^process_login$ admin/process_login.php [L]
+# RewriteRule ^dashboard$ admin/dashboard.php [L]
+# RewriteRule ^manage_order$ admin/manage_order.php [L]
+
+# # Default to index.php for root
+# RewriteRule ^$ index.php [L]
